@@ -1,0 +1,83 @@
+.stApp{
+    background: linear-gradient(
+        135deg,
+        #071523,
+        #0d2d47,
+        #184265
+    );
+    min-height:100vh;
+    font-family: 'Segoe UI', sans-serif;
+    color: #ecf4ff;
+}
+
+.card{
+    background-color: rgba(13, 39, 60, 0.95);
+    padding: 26px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+    margin-bottom: 28px;
+    border-left: 5px solid #38c176;
+}
+
+.card p{
+    color: #d7e4f2;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+h1, h2, h3, h4{
+    color: #f0f9ff;
+    margin-top: 0;
+}
+
+h1{
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+    letter-spacing: -0.06rem;
+}
+
+h2, h3{
+    color: #d7e4f2;
+}
+
+h4{
+    color: #b8dfff;
+}
+
+div[data-testid="metric-container"]{
+    background-color: rgba(255, 255, 255, 0.98);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.prediction-box{
+    background: linear-gradient(
+        135deg,
+        #38c176,
+        #7dd89d
+    );
+    padding: 24px;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #071523;
+    margin-top: 18px;
+}
+
+.css-1d391kg {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.stMarkdown {
+    color: #e9f5ff;
+}
+
+.css-1aumxhk {
+    color: #e9f5ff;
+}
+
+.css-1d391kg .st-bf {
+    color: #ffffff;
+}
